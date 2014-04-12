@@ -3,7 +3,7 @@
 Bacharel em Sistemas de Informação  
 Desenvolvedor Front-End/Backend  
 Pós-graduando em Desenvolvimento Web  
-*rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=01E64uynKZ5oCCHiqecgvhjA==&amp;c=UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\07501E64uynKZ5oCCHiqecgvhjA\75\75\46c\75UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Reveal this e-mail address">...</a>@live.com*
+*rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=01E64uynKZ5oCCHiqecgvhjA==&amp;c=UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\07501E64uynKZ5oCCHiqecgvhjA\75\75\46c\75UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Clique aqui para revelar o e-mail para contato">...</a>@live.com*
 
 ##Perfil Profissional
 

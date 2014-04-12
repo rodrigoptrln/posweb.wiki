@@ -2,10 +2,9 @@
 **Rodrigo Paterlini**    
 <small>Bacharel em Sistemas de Informação  
 Desenvolvedor Front-End/Backend  
-Pós-graduando em Desenvolvimento Web</small>
-___ 
+Pós-graduando em Desenvolvimento Web
+- - -
 **Perfil Profissional**
-<small>
 Conhecimento pleno em linguagens HTML, CSS, JavaScript (ECMAScript) e aplicações Node.js  
 
 Conhecimento em CMS/CMF Magento, Drupal, Ghost e framework Zend  
@@ -20,10 +19,10 @@ Conhecimento básico das liguagens de programação PHP, Java, Python e Ruby
 
 Conhecimento básico do processo de desenvolvimento SCRUM/Kanban  
   
-Conhecimento intermediário da língua inglesa</small>
-___  
+Conhecimento intermediário da língua inglesa
+- - -
 **Experiência Profissional**
-<small>
+
 Avadora Digital, Londrina-PR  
 Desenvolvedor Front-End  
 2/1/2013 – 9/8/2013
@@ -38,14 +37,14 @@ Estagiário – Projetos Acadêmicos (Fundação Araucária)
   
 Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP  
 Estagiário – Projetos Acadêmicos (Fundação Araucária)  
-2/1/2008 – 3/3/2009</small>
-___
+2/1/2008 – 3/3/2009
+- - -
 **Educação**
-<small>
+
 UTFPR, Londrina - PR  
 Pós-graduando em Desenvolvimento Web  
 Iniciado em 1/2/2014  
   
 Unifil, Londrina - PR  
 Bacharel em Sistemas de Informação  
-12/12/2012</small>
+12/12/2012

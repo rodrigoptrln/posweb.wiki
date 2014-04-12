@@ -8,7 +8,7 @@ Pós-graduando em Desenvolvimento Web
 
 Conhecimento pleno em linguagens HTML, CSS, JavaScript (ECMAScript) e aplicações Node.js  
 
-Conhecimento em CMS/CMF Magento, Drupal, Ghost e framework Zend  
+Conhecimento em CMS/CMF Magento, Drupal, Ghost e framework de desenv. Zend  
 
 Habilidade com o uso de pré-processador CSS (SASS/Compass)  
 

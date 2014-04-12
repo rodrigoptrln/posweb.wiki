@@ -1,15 +1,12 @@
-
-#Curriculum Vitae
-_ _ _  
-
 ![gravatar de Rodrigo Paterlini](http://www.gravatar.com/avatar/96a17daa64bbc0317be04fa3a87bf6e5 "Rodrigo Paterlini")  
-**<big>Rodrigo Paterlini</big>**    
-Bacharel em Sistemas de Informação  
+**Rodrigo Paterlini**    
+<small>Bacharel em Sistemas de Informação  
 Desenvolvedor Front-End/Backend  
-Pós-graduando em Desenvolvimento Web
-  
-##Perfil Profissional    
-Conhecimento pleno em linguagens HTML, CSS, JavaScript (ECMAScript) e aplicações Node.js    
+Pós-graduando em Desenvolvimento Web</small>
+___ 
+**Perfil Profissional**
+<small>
+Conhecimento pleno em linguagens HTML, CSS, JavaScript (ECMAScript) e aplicações Node.js  
 
 Conhecimento em CMS/CMF Magento, Drupal, Ghost e framework Zend  
 
@@ -23,12 +20,13 @@ Conhecimento básico das liguagens de programação PHP, Java, Python e Ruby
 
 Conhecimento básico do processo de desenvolvimento SCRUM/Kanban  
   
-Conhecimento intermediário da língua inglesa  
-  
-##Experiência Profissional    
-Grupo Avadora, Londrina-PR  
+Conhecimento intermediário da língua inglesa</small>
+___  
+**Experiência Profissional**
+<small>
+Avadora Digital, Londrina-PR  
 Desenvolvedor Front-End  
-2/1/2013 – 9/8/2013  
+2/1/2013 – 9/8/2013
   
 UTFPR, Londrina-PR  
 Estagiário - Desenvolvedor Back-End (PHP)  
@@ -40,13 +38,14 @@ Estagiário – Projetos Acadêmicos (Fundação Araucária)
   
 Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP  
 Estagiário – Projetos Acadêmicos (Fundação Araucária)  
-2/1/2008 – 3/3/2009  
-  
-##Educação  
+2/1/2008 – 3/3/2009</small>
+___
+**Educação**
+<small>
 UTFPR, Londrina - PR  
 Pós-graduando em Desenvolvimento Web  
 Iniciado em 1/2/2014  
   
 Unifil, Londrina - PR  
 Bacharel em Sistemas de Informação  
-12/12/2012
+12/12/2012</small>

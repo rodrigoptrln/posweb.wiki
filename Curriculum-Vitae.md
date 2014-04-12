@@ -3,7 +3,6 @@
 Bacharel em Sistemas de Informação  
 Desenvolvedor Front-End/Backend  
 Pós-graduando em Desenvolvimento Web  
-http://www.google.com/recaptcha/mailhide/d?k=015is1nyrQAaoz86ZWwMuHPw==&c=iRO8htIAJx_9ENzwkE0QB_F-sRSK7JQw7i_jb1D4Ol0=
 
 ##Perfil Profissional
 
@@ -50,3 +49,6 @@ Iniciado em 1/2/2014
 Unifil, Londrina - PR  
 Bacharelado em Sistemas de Informação  
 12/12/2012
+
+**Contato**
+rodp<a href="http://www.google.com/recaptcha/mailhide/d?k=015is1nyrQAaoz86ZWwMuHPw==&amp;c=iRO8htIAJx_9ENzwkE0QB_F-sRSK7JQw7i_jb1D4Ol0=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\075015is1nyrQAaoz86ZWwMuHPw\75\75\46c\75iRO8htIAJx_9ENzwkE0QB_F-sRSK7JQw7i_jb1D4Ol0\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Reveal this e-mail address">...</a>@gmail.com

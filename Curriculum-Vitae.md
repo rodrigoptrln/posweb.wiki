@@ -1,5 +1,5 @@
 ![gravatar de Rodrigo Paterlini](http://www.gravatar.com/avatar/96a17daa64bbc0317be04fa3a87bf6e5 "Rodrigo Paterlini")  
-**Rodrigo Paterlini**    
+**RODRIGO PATERLINI**    
 Bacharel em Sistemas de Informação  
 Desenvolvedor Front-End/Backend  
 Pós-graduando em Desenvolvimento Web  

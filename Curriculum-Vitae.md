@@ -7,13 +7,13 @@ Pós-graduando em Desenvolvimento Web
 
 ##Perfil Profissional
 
-Conhecimento pleno em linguagens HTML, CSS, JavaScript (ECMAScript) e aplicações Node.js  
+Conhecimento pleno em linguagens HTML, CSS, JavaScript 
 
-Conhecimento em CMS/CMF Magento, Drupal, Ghost e estruturação do Zend Framework
+Conhecimento em CMS/CMF Magento, Drupal, estruturação do Zend Framework, plataforma Node.js
 
 Habilidade com o uso de pré-processador CSS (SASS/Compass)  
 
-Conhecimento em desenvolvimento web com acessibilidade  
+Conhecimento em desenvolvimento web com acessibilidade, responsivo
 
 Conhecimento pleno do paradigma de programação orientado a objetos  
 

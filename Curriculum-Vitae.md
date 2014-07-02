@@ -45,7 +45,7 @@ Estagiário – Projetos Acadêmicos (Fundação Araucária)
 
 UTFPR, Londrina - PR  
 Pós-graduando em Desenvolvimento Web  
-Iniciado em 1/2/2014  
+Iniciado em 01/02/2014  
   
 Unifil, Londrina - PR  
 Bacharelado em Sistemas de Informação  

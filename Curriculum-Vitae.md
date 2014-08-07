@@ -40,17 +40,17 @@ Unifil, Londrina-PR
 Estagiário – Projetos Acadêmicos (Fundação Araucária)  
 10/05/2010 – 20/06/2011  
   
-Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP
-Técnico em Informática 
+Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP<br>
+Técnico em Informática<br>
 02/01/2008 – 03/03/2009
 
 ***
 ##Educação
 
 UTFPR, Londrina - PR   
-Pós-graduando em Desenvolvimento Web   
+Pós-graduando em Desenvolvimento Web<br>
 Iniciado em 01/02/2014   
   
 Unifil, Londrina - PR  
-Bacharelado em Sistemas de Informação
+Bacharelado em Sistemas de Informação<br>
 12/12/2012

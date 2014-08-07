@@ -50,5 +50,5 @@ Pós-graduando em Desenvolvimento Web
 Iniciado em 01/02/2014   
   
 Unifil, Londrina - PR  
-Bacharelado em Sistemas de Informação  
+Bacharelado em Sistemas de Informação<br>
 12/12/2012

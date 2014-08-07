@@ -5,6 +5,7 @@ Desenvolvedor Front-End/Backend
 Pós-graduando em Desenvolvimento Web  
 *rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=01E64uynKZ5oCCHiqecgvhjA==&amp;c=UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\07501E64uynKZ5oCCHiqecgvhjA\75\75\46c\75UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Clique aqui para revelar o e-mail para contato">. . .</a>@live.com*
 
+***
 ##Perfil Profissional
 
 Conhecimento pleno em linguagens HTML, CSS
@@ -24,7 +25,7 @@ Conhecimento básico em linguagens de programação PHP, Python e Ruby
 Conhecimento básico da metodologia de desenvolvimento SCRUM/Kanban  
 
 Conhecimento da língua inglesa (nível intermediário/avançado)  
-
+***
 ##Experiência Profissional
 
 Avadora Digital, Londrina-PR  
@@ -41,11 +42,9 @@ Estagiário – Projetos Acadêmicos (Fundação Araucária)
   
 Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP
 Técnico em Informática 
-
 02/01/2008 – 03/03/2009
 
 ***
-
 ##Educação
 
 UTFPR, Londrina - PR   

@@ -31,7 +31,7 @@ Desenvolvedor front-end
 02/01/2013 – 09/08/2013
   
 UTFPR, Londrina-PR  
-Programador PHP (Estagio)  
+Programador PHP (Estágio)  
 05/12/2011 – 30/11/2012  
   
 Unifil, Londrina-PR  
@@ -39,7 +39,7 @@ Projetos acadêmicos em informática (Fundação Araucária)
 10/05/2010 – 20/06/2011  
   
 Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP
-Técnico em Informática
+Técnico em Informática<br>
 02/01/2008 – 03/03/2009
 
 ***
@@ -47,8 +47,9 @@ Técnico em Informática
 
 UTFPR, Londrina - PR   
 Pós-graduando em Desenvolvimento Web
-Iniciado em 01/02/2014 - término: 15/05/2015    
+Iniciado em 01/02/2014 
+Término: 15/05/2015    
   
 Unifil, Londrina - PR  
-Bacharelado em Sistemas de Informação
+Bacharelado em Sistemas de Informação<br>
 12/12/2012

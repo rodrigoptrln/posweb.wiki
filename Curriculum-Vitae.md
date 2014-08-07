@@ -10,7 +10,7 @@ E-mail: *rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=01E64uynKZ5oC
 
 Conhecimento pleno em linguagens de marcação e estilo HTML, CSS (e pré-processadores)
 
-Conhecimento em desenvolvimento web com acessibilidade, responsividade (técnica mobile first)
+Conhecimento em desenvolvimento web com acessibilidade, responsividade (mobile first)
 
 Conhecimento em linguagem JavaScript (nível intermediário) e API jQuery 
 

@@ -3,54 +3,52 @@
 Bacharel em Sistemas de Informação  
 Desenvolvedor Front-End/Backend  
 Pós-graduando em Desenvolvimento Web  
-*rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=01E64uynKZ5oCCHiqecgvhjA==&amp;c=UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\07501E64uynKZ5oCCHiqecgvhjA\75\75\46c\75UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Clique aqui para revelar o e-mail para contato">. . .</a>@live.com*
+E-mail: *rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=01E64uynKZ5oCCHiqecgvhjA==&amp;c=UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\07501E64uynKZ5oCCHiqecgvhjA\75\75\46c\75UvY8cSRiETN3Ocx2cgPpRrUwv5hW8cpGoOgL1KS6oZc\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Clique aqui para revelar o e-mail para contato">. . .</a>@live.com*
 
 ***
 ##Perfil Profissional
 
-Conhecimento pleno em linguagens HTML, CSS
-
-Habilidade com o uso de pré-processador CSS (SASS/Compass)  
-
-Conhecimento em linguagem JavaScript (nível intermediário) 
+Conhecimento pleno em linguagens de marcação e estilo HTML, CSS (e pré-processadores)
 
 Conhecimento em desenvolvimento web com acessibilidade, responsividade (técnica mobile first)
 
-Conhecimento básico em CMS/CMF Magento, Drupal, estruturação do Zend Framework, plataforma Node.js
+Conhecimento em linguagem JavaScript (nível intermediário) e API jQuery 
 
-Conhecimento pleno do paradigma de programação orientado a objetos  
+Conhecimento em desenvolvimento server-side plataforma Node.js
 
 Conhecimento básico em linguagens de programação PHP, Python e Ruby   
 
-Conhecimento básico da metodologia de desenvolvimento SCRUM/Kanban  
+Conhecimento pleno do paradigma de programação orientado a objetos  
 
-Conhecimento da língua inglesa (nível intermediário/avançado)  
+Conhecimento prático do framework Scrum/Kanban (método ágil de processo de desenvolvimento)  
+
+Conhecimento da língua inglesa (nível de intermediário/avançado)  
 ***
 ##Experiência Profissional
 
 Avadora Digital, Londrina-PR  
-Desenvolvedor Front-End  
-2/1/2013 – 9/8/2013
+Desenvolvedor front-end  
+02/01/2013 – 09/08/2013
   
 UTFPR, Londrina-PR  
-Estagiário - Desenvolvedor Back-End (PHP)  
+Programador PHP (Estagio)  
 05/12/2011 – 30/11/2012  
   
 Unifil, Londrina-PR  
-Estagiário – Projetos Acadêmicos (Fundação Araucária)  
+Projetos acadêmicos em informática (Fundação Araucária)  
 10/05/2010 – 20/06/2011  
   
-Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP<br>
-Técnico em Informática<br>
+Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP
+Técnico em Informática
 02/01/2008 – 03/03/2009
 
 ***
 ##Educação
 
 UTFPR, Londrina - PR   
-Pós-graduando em Desenvolvimento Web<br>
-Iniciado em 01/02/2014   
+Pós-graduando em Desenvolvimento Web
+Iniciado em 01/02/2014 - término: 15/05/2015    
   
 Unifil, Londrina - PR  
-Bacharelado em Sistemas de Informação<br>
+Bacharelado em Sistemas de Informação
 12/12/2012

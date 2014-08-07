@@ -18,7 +18,7 @@ Conhecimento em desenvolvimento server-side plataforma Node.js
 
 Conhecimento básico em linguagens de programação PHP, Python e Ruby   
 
-Conhecimento pleno do paradigma de programação orientado a objetos  
+Conhecimento pleno do paradigma de programação Orientado a Objetos  
 
 Conhecimento prático do framework Scrum/Kanban (método ágil de processo de desenvolvimento)  
 

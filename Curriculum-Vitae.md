@@ -33,15 +33,17 @@ Desenvolvedor Front-End
   
 UTFPR, Londrina-PR  
 Estagiário - Desenvolvedor Back-End (PHP)  
-5/12/2011 – 30/11/2012  
+05/12/2011 – 30/11/2012  
   
 Unifil, Londrina-PR  
 Estagiário – Projetos Acadêmicos (Fundação Araucária)  
-10/5/2010 – 20/6/2011  
+10/05/2010 – 20/06/2011  
   
-Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP  
+Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP
 Técnico em Informática 
-2/1/2008 – 3/3/2009
+02/01/2008 – 03/03/2009
+
+***
 
 ##Educação
 
@@ -50,5 +52,5 @@ Pós-graduando em Desenvolvimento Web
 Iniciado em 01/02/2014   
   
 Unifil, Londrina - PR  
-Bacharelado em Sistemas de Informação<br>
+Bacharelado em Sistemas de Informação
 12/12/2012

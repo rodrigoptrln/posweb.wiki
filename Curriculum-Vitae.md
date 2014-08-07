@@ -40,7 +40,7 @@ Estagiário – Projetos Acadêmicos (Fundação Araucária)
 10/5/2010 – 20/6/2011  
   
 Voki Serviços de Informática S/A (Empresa do Grupo Telefônica), São Paulo-SP  
-Estagiário – Projetos Acadêmicos (Fundação Araucária)  
+Técnico em Informática 
 2/1/2008 – 3/3/2009
 
 ##Educação

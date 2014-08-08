@@ -8,19 +8,19 @@ contato: *rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=01E64uynKZ5o
 ***
 ##Perfil Profissional
 
-Conhecimento pleno em linguagens de marcação e estilo HTML, CSS (e pré-processadores)
+Conhecimento pleno em linguagens de marcação e estilo HTML, CSS
 
 Conhecimento em desenvolvimento web com acessibilidade, responsividade (mobile first)
 
 Conhecimento em linguagem JavaScript (nível intermediário) e API jQuery 
 
-Conhecimento em desenvolvimento server-side plataforma Node.js
+Conhecimento básico em desenvolvimento server-side plataforma Node.js
 
 Conhecimento básico em linguagens de programação PHP, Python e Ruby   
 
 Conhecimento pleno do paradigma de programação Orientado a Objetos  
 
-Conhecimento prático do framework Scrum/Kanban (método ágil de processo de desenvolvimento)  
+Conhecimento prático do framework Scrum/Kanban (método ágil para desenvolvimento)  
 
 Conhecimento da língua inglesa (nível de intermediário/avançado)  
 ***

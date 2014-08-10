@@ -46,7 +46,7 @@ Técnico em Informática<br>
 ##Educação
 
 UTFPR, Londrina - PR   
-Pós-graduando em Desenvolvimento Web<br>
+Especialização em Desenvolvimento Web<br>
 01/02/2014 – 15/05/2015    
   
 Unifil, Londrina - PR  

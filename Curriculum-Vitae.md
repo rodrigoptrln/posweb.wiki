@@ -16,7 +16,7 @@ Conhecimento em linguagem JavaScript (nível intermediário) e API jQuery
 
 Conhecimento básico em desenvolvimento server-side plataforma Node.js
 
-Conhecimento básico em linguagens de programação PHP, Python e Ruby   
+Conhecimento básico em linguagens de programação PHP-OO, Python   
 
 Conhecimento pleno do paradigma de programação Orientado a Objetos  
 

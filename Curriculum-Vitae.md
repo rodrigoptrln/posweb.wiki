@@ -16,13 +16,15 @@ Conhecimento em linguagem JavaScript (nível intermediário) e API jQuery
 
 Conhecimento básico em desenvolvimento server-side plataforma Node.js
 
-Conhecimento básico em linguagens de programação PHP-OO, Python   
+Conhecimento básico em linguagens de programação PHP-OO, Python, Java   
 
 Conhecimento pleno do paradigma de programação Orientado a Objetos e framework de desenvolvimento MVC 
 
 Conhecimento prático do framework Scrum/Kanban (método ágil para desenvolvimento)  
 
 Conhecimento da língua inglesa (nível de intermediário/avançado)  
+
+Em aprendizagem - C# ASP.NET MVC4/MVC5  
 ***
 ##Experiência Profissional
 

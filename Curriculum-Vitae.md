@@ -10,23 +10,25 @@ Pós-graduando em Desenvolvimento Web
 
 Conhecimento pleno em linguagens de marcação e estilo HTML, CSS
 
-Conhecimento em desenvolvimento web com acessibilidade, responsividade (mobile first)
+Conhecimento em desenvolvimento web com acessibilidade, adaptativo/responsivo
 
-Conhecimento em linguagem JavaScript (nível intermediário) e API jQuery 
+Conhecimento em linguagem JavaScript e API jQuery
 
-Conhecimento básico em desenvolvimento server-side plataforma Node.js
+Conhecimento em desenvolvimento server-side plataforma Node.js/MEAN
 
-Conhecimento básico em linguagens de programação PHP-OO, Python, Java   
+Conhecimento básico em linguagens de programação orientado a objetos PHP, Python (bem como seus Design Patterns)
 
-Conhecimento pleno do paradigma de programação Orientado a Objetos e framework de desenvolvimento MVC 
+Conhecimento prático em programação Orientado a Objetos e frameworks de desenvolvimento MVC e variações 
 
 Conhecimento prático do framework Scrum/Kanban (método ágil para desenvolvimento)  
 
 Conhecimento da língua inglesa (nível de intermediário/avançado)  
 
-Em aprendizagem - C# ASP.NET MVC4/MVC5  
 ***
 ##Experiência Profissional
+
+Desenvolvedor Web
+desde 10/03/2014
 
 Avadora Digital, Londrina-PR  
 Desenvolvedor front-end  

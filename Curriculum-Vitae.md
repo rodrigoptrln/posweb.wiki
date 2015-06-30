@@ -51,7 +51,7 @@ Técnico em Informática<br>
 
 UTFPR, Londrina - PR   
 Especialização em Desenvolvimento Web<br>
-01/02/2014 – 15/05/2015    
+01/02/2014 – 15/10/2015    
   
 Unifil, Londrina - PR  
 Bacharelado em Sistemas de Informação<br>

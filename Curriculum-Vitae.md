@@ -27,7 +27,7 @@ Conhecimento da língua inglesa (nível de intermediário/avançado)
 ***
 ##Experiência Profissional
 
-Desenvolvedor Web  
+Desenvolvedor Web Pleno  
 desde 10/03/2014
 
 Avadora Digital, Londrina-PR  

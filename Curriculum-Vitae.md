@@ -4,7 +4,7 @@ Full Stack Developer
 Formado em Sistemas de Informação    
 Pós-graduado em Desenvolvimento Web (UTFPR)    
 
-***rodr<a href="http://www.google.com/recaptcha/mailhide/d?k=6LcRU3QdAAAAAF3DdCV3pLp4e1hfPRzyoec2ptoT=" onclick="window.open('http://www.google.com/recaptcha/mailhide/d?k\07501E64uynKZ5oCCHiqecgvhjA\75\75\46c\6LcRU3QdAAAAAF3DdCV3pLp4e1hfPRzyoec2ptoT\075', '', 'toolbar=0,scrollbars=0,location=0,statusbar=0,menubar=0,resizable=0,width=500,height=300'); return false;" title="Clique aqui para revelar o e-mail para contato">. . .</a>@live.com***
+*** <a href="https://mailhide.io/e/zT9c05eI" onclick="popup=window.open('https://mailhide.io/e/zT9c05eI','mailhidepopup','width=580,height=635'); return false;">r......@gmail.com</a>***
 
 ***
 ##Perfil Profissional

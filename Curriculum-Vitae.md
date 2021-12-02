@@ -34,6 +34,8 @@ e seus Design Patterns
 
 Conhecimento prático dos frameworks Scrum/Kanban
 
+Fluência em Sistemas Linux/Windows
+
 Conhecimento da língua inglesa (nível intermediário/avançado)
 
 

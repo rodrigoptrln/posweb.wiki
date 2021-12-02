@@ -7,25 +7,36 @@ Pós-graduado em Desenvolvimento Web (UTFPR)
 
 ***
 ##Perfil Profissional
-<p>
-Experiência em desenvolvimento de aplicações web/mobile </br>
-Conhecimento pleno de linguagens de marcação e estilo HTML, CSS (SASS/Tailwind) </br>
-Desenvolvimento web com acessibilidade, adaptativo/responsivo</br>
-Bibliotecas Bootstrap (entre outras), Backbone.js, Svelte, React JS e React Native (mobile)... </br>
-Frameworks Flutter, Flask...</br>
-Experiência com Frameworks MVC e variações - Flask, Dash, CodeIgniter... </br></br>
 
-Conhecimento avançado em linguagens ECMAScript (JS), Python, Dart, PHP, básico em Java </br>
-Experiência em desenvolvimento server-side plataforma Node.js/MERN </br></br>
+Experiência em desenvolvimento de aplicações web/mobile
 
-Experiência com a utilização da ferramenta Docker </br></br>
+Conhecimento pleno de linguagens de marcação e estilo HTML,
+CSS (SASS/Tailwind)
 
-Conhecimento pleno do paradigma O.O. (PHP/Python), e seus Design Patterns </br></br>
+Desenvolvimento web com acessibilidade, adaptativo/responsivo
 
-Conhecimento prático de frameworks Scrum/Kanban </br></br>
+Bibliotecas Bootstrap (entre outras), Backbone.js, Svelte,
+React JS e React Native (mobile)
 
-Conhecimento da língua inglesa (nível intermediário/avançado) </br></br>  
-</p>
+Experiência com o framework Flutter 
+
+Experiência com Frameworks MVC/variações - Flask, Dash, CodeIgniter
+
+Conhecimento avançado em linguagens ECMAScript (JS), Python, Dart,
+PHP, básico em Java </br>
+
+Experiência em desenvolvimento server-side plataforma Node.js/MERN
+
+Experiência com a utilização da ferramenta Docker
+
+Conhecimento pleno do paradigma O.O. (PHP/Python),
+e seus Design Patterns
+
+Conhecimento prático dos frameworks Scrum/Kanban
+
+Conhecimento da língua inglesa (nível intermediário/avançado)
+
+
 ***
 ##Experiência Profissional
 

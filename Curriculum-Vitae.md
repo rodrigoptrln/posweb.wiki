@@ -3,8 +3,7 @@
 Full Stack Developer    
 Formado em Sistemas de Informação    
 Pós-graduado em Desenvolvimento Web (UTFPR)    
-
-Encontre meu email aqui: <a target="_blank" href="https://mailhide.io/e/zT9c05eI">https://mailhide.io/e/zT9c05eI</a>
+Encontre meu email aqui:   <a target="_blank" href="https://mailhide.io/e/zT9c05eI">https://mailhide.io/e/zT9c05eI</a>
 
 ***
 ##Perfil Profissional

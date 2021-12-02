@@ -8,23 +8,23 @@ Pós-graduado em Desenvolvimento Web (UTFPR)
 ***
 ##Perfil Profissional
 
-Experiência em desenvolvimento de aplicações web/mobile
-Conhecimento pleno de linguagens de marcação e estilo HTML, CSS (SASS/Tailwind)
-Desenvolvimento web com acessibilidade, adaptativo/responsivo,
-Bibliotecas Bootstrap (entre outras), Backbone.js, Svelte, React JS e React Native (mobile)...
-Frameworks Flutter, Flask...  
-Experiência com Frameworks MVC e variações - Flask, Dash, CodeIgniter...
+Experiência em desenvolvimento de aplicações web/mobile</br>
+Conhecimento pleno de linguagens de marcação e estilo HTML, CSS (SASS/Tailwind)</br>
+Desenvolvimento web com acessibilidade, adaptativo/responsivo</br>
+Bibliotecas Bootstrap (entre outras), Backbone.js, Svelte, React JS e React Native (mobile)...</br>
+Frameworks Flutter, Flask...</br>
+Experiência com Frameworks MVC e variações - Flask, Dash, CodeIgniter...</br></br>
 
-Conhecimento avançado em linguagens ECMAScript (JS), Python, Dart, PHP, básico em Java
-Experiência em desenvolvimento server-side plataforma Node.js/MERN
+Conhecimento avançado em linguagens ECMAScript (JS), Python, Dart, PHP, básico em Java</br>
+Experiência em desenvolvimento server-side plataforma Node.js/MERN</br></br>
 
-Experiência com a utilização da ferramenta Docker
+Experiência com a utilização da ferramenta Docker</br></br>
 
-Conhecimento pleno do paradigma O.O. (PHP/Python), e seus Design Patterns
+Conhecimento pleno do paradigma O.O. (PHP/Python), e seus Design Patterns</br></br>
 
-Conhecimento prático de frameworks Scrum/Kanban
+Conhecimento prático de frameworks Scrum/Kanban</br></br>
 
-Conhecimento da língua inglesa (nível intermediário/avançado)  
+Conhecimento da língua inglesa (nível intermediário/avançado)</br></br>  
 
 ***
 ##Experiência Profissional

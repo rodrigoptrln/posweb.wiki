@@ -1,6 +1,6 @@
 ![gravatar de Rodrigo Paterlini](http://www.gravatar.com/avatar/ed0124bfe3269b2e291b6e037ae21bbd "Rodrigo Paterlini")  
 **RODRIGO PATERLINI**    
-Full Stack Developer
+Full Stack Developer    
 Formado em Sistemas de Informação    
 Pós-graduado em Desenvolvimento Web (UTFPR)    
 

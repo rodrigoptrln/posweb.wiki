@@ -4,7 +4,8 @@ Full Stack Developer
 Formado em Sistemas de Informação    
 Pós-graduado em Desenvolvimento Web (UTFPR)    
 
-Email: <a href="https://mailhide.io/e/zT9c05eI" onclick="popup=window.open('https://mailhide.io/e/zT9c05eI','mailhidepopup','width=580,height=635'); return false;">r......@gmail.com</a>   
+<a href="https://mailhide.io/e/zT9c05eI" onclick="popup=window.open('https://mailhide.io/e/zT9c05eI','mailhidepopup','width=580,height=635'); return false;">r......@gmail.com</a>
+
 
 ***
 ##Perfil Profissional

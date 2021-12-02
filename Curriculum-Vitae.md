@@ -1,4 +1,4 @@
-![gravatar de Rodrigo Paterlini](http://www.gravatar.com/avatar/96a17daa64bbc0317be04fa3a87bf6e5 "Rodrigo Paterlini")  
+![gravatar de Rodrigo Paterlini](http://www.gravatar.com/avatar/f761658908f5dfdebd60629f0c09cd26 "Rodrigo Paterlini")  
 **RODRIGO PATERLINI**    
 Formado em Sistemas de Informação
 Desenvolvedor Full Stack

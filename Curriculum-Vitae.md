@@ -22,8 +22,7 @@ Experiência com o framework Flutter
 
 Experiência com Frameworks MVC/variações - Flask, Dash, CodeIgniter
 
-Conhecimento avançado em linguagens ECMAScript (JS), Python, Dart,
-PHP, básico em Java </br>
+Conhecimento avançado em linguagens ECMAScript (JS), Python, Dart, PHP   
 
 Experiência em desenvolvimento server-side plataforma Node.js/MERN
 
